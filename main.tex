@@ -1,0 +1,44 @@
+\documentclass[a4paper,11pt]{ltjsreport}
+
+\usepackage{sn-preamble}
+
+\usepackage{sn-bib}
+\addbibresource{library.bib}
+
+\begin{document}
+%%%%%%%タイトル%%%%%%%
+
+\input{matter/cover}
+\thispagestyle{empty}               %%ページ番号を空にする
+
+\clearpage   
+
+%%
+%%
+%%%%%%要旨・目次%%%%%%
+\pagenumbering{roman} 
+
+%\setcounter{tocdepth}{2}
+\tableofcontents                    %%目次の作成
+\clearpage       
+%%
+%%%%%序文・本文%%%%%%%   
+
+\pagenumbering{arabic}           %%ページ番号をarabic体に
+\input{body/1_intro}
+
+%%
+\appendix
+% \input{appx/A_}
+
+%%
+\clearpage
+%%%%%%謝辞，参考文献%%%%%%%%
+\pagenumbering{roman} 
+
+% \printbibliography[title={参考文献},heading=bibintoc]
+%%
+\input{matter/ack}
+
+
+\end{document}
